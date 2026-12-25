@@ -37,3 +37,16 @@ Grade: A
 Status: passed
 Message: Excellent work!
 PS C:\Users\User\Desktop\10x all\hw04-grade> 
+
+## Summary Table
+
+| ქულა | მოსალოდნელი შეფასება | რა დაბეჭდა პროგრამამ |
+
+| 0 | F | Grade: F, not passed, Needs more study. |
+| 50 | F | Grade: F, not passed, Needs more study. |
+| 51 | E | Grade: E, passed, Barely passed. |
+| 87 | B | Grade: B, passed, Great job! |
+| 91 | A | Grade: A, passed, Excellent work! |
+| 100 | A | Grade: A, passed, Excellent work! |
+
+
